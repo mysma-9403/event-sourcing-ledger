@@ -1,0 +1,8 @@
+/vendor/
+/var/
+/.phpunit.cache/
+/coverage/
+composer.lock
+.idea/
+.DS_Store
+*.db
